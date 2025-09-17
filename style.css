@@ -1,0 +1,135 @@
+/* General Styling */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff; /* White background */
+    color: #333333; /* Dark gray for text */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Aligned to top */
+    min-height: 100vh;
+    padding-top: 50px; /* Added padding to move container down */
+    margin: 0;
+}
+
+.container {
+    background-color: #f9f9f9; /* Light gray */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Softened shadow */
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Form Styling */
+#task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="time"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dddddd; /* Lighter border */
+    border-radius: 8px;
+    background-color: #ffffff; /* White background */
+    color: #333333; /* Dark text */
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+.datetime-inputs {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff; /* Standard blue */
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Task List Styling */
+#task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-item {
+    background-color: #ffffff; /* White background for tasks */
+    border: 1px solid #eeeeee; /* Light border */
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: opacity 0.3s ease;
+}
+
+.task-item.completed .task-details .task-text {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.task-details {
+    display: flex;
+    flex-direction: column;
+    margin-right: 15px; /* Add space between text and actions */
+}
+
+.task-text {
+    font-size: 18px;
+    word-break: break-all;
+}
+
+.task-datetime {
+    font-size: 12px;
+    color: #777; /* Darker gray for date */
+    margin-top: 5px;
+}
+
+.task-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Add space between action items */
+}
+
+.task-actions button {
+    background: none;
+    border: none;
+    color: #555555; /* Dark gray icons */
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold; /* Make symbols bolder */
+    padding: 5px;
+    line-height: 1; /* Helps with alignment */
+}
+
+/* New style for the checkbox */
+.task-actions .complete-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.task-actions .edit-btn:hover { color: #ffc107; }
+.task-actions .delete-btn:hover { color: #dc3545; }
